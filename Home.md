@@ -3,3 +3,7 @@ Hello and thank you for being interested in NoHoPython by [Michael Wang](https:/
 
 Index:
 1. [CLI Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage)
+    - [Environment Setup](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#environment-setup)
+    - [Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#usage)
+    - [Flags](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#flags)
+    - [Shorthand Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#shorthand-usage)
