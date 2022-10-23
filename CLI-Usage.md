@@ -15,11 +15,12 @@ nhp [sourceFile] [outputFile] [flags]
 
 ### Flags
 Simply include one or more of these flags after the output, in the `[flags]` section:
-| Name | Functionality |
+| Flag(s) | Functionality |
 | --- | --- |
 | `-noassert` | Omits compilation of all assert statements. |
 | `-nobounds` | Omits runtime bounds-checking. |
 | `-nogcc` | Emits standard C, rather than GCC C; expression-statements won't be used. |
+| `-callstack` or `-stacktrace` | Enables stack trace reporting for runtime errors. |
 
 ## Shorthand Usage
 ```
