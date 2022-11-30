@@ -17,10 +17,15 @@ nhp [sourceFile] [outputFile] [flags]
 Simply include one or more of these flags after the output, in the `[flags]` section:
 | Flag(s) | Functionality |
 | --- | --- |
+| `-credits` | Prints credits. |
 | `-noassert` | Omits compilation of all assert statements. |
 | `-nobounds` | Omits runtime bounds-checking. |
 | `-nogcc` | Emits standard C, rather than GCC C; expression-statements won't be used. |
 | `-callstack` or `-stacktrace` | Enables stack trace reporting for runtime errors. |
+| `-memfail` | Checks if malloc fails, [more info here](https://github.com/TheRealMichaelWang/NoHoPython/wiki/Memory-Analysis#the--memfail-flag). |
+| `-meman1` or `-leaksan` | Enables memory analysis level 1, [more info here](https://github.com/TheRealMichaelWang/NoHoPython/wiki/Memory-Analysis#memory-analysis-level-1--meman1). |
+| `-meman2` or `-leaksize` | Enables memory analysis level 2, [more info here](https://github.com/TheRealMichaelWang/NoHoPython/wiki/Memory-Analysis#memory-analysis-level-2--meman2) |
+| `-header` | Generates a c header, along with c source, which can be used by c code to interop with your code. |
 
 ## Shorthand Usage
 ```
