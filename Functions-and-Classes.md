@@ -1,4 +1,4 @@
-### Key Differences from Python, C
+### Key Differences from Python and C
 ***
 * `array<char>` is used instead of `string`
 * A `main()` function needs to be defined
@@ -19,6 +19,11 @@ Classes are for the most part like Python classes. As a result, you still need `
 ### Functions
 ***
 To create functions in NHP, you would do the following:
-`def func_name(T parameter_name) type:`
+`def func_name() type:`
 
-The `type` keyword needs to be defined. The required `main()` function, however, is exempt from this.
+The `type` keyword defines return type. If you want a value to be return, define `type`. Else, the function will return **nothing**.
+
+#### Parameters
+Parameters require you specify the type that will be used by the parameter. 
+
+Example: `def test_func(int numberToTakeIn) int'
