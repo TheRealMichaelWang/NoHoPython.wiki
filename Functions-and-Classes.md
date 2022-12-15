@@ -6,7 +6,7 @@
 * You do not have to type `;` at the end of each line
 * To call functions contained in modules, you do `module_name::func()`
 
-##### REMINDER: Indentation and letter casing matters in NHP
+**REMINDER: Indentation and letter casing matters in NHP**
 
 ### Classes
 ***
