@@ -35,7 +35,7 @@ The `type` keyword defines return type. If you want a value to be return, define
 #### Parameters
 Parameters require you specify the type that will be used by the parameter. 
 
-Example: `def test_func(int numberToTakeIn) int'
+Example: `def test_func(int numberToTakeIn) int:`
 
 
 ## Examples
