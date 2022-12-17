@@ -12,7 +12,7 @@ The benefits and features of NHP are the following:
   - Supports closures, which are functions that can capture variables outside of its lexical scope
   - No globals. Functions only can mutate arguments, and captured classes in addition to its locally defined variables.
 - Code organized via a powerful module system
-  - No C++-esque `using namespace`'s(prevents pollution of the global namespace)
+  - No C++-esque `using namespace` (prevents pollution of the global namespace)
 - Runtime Saftey
   - Array access' are all bounds checked.
 - Easy C interop
