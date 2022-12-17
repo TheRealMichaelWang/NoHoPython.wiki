@@ -1,7 +1,7 @@
 # North Hollywood Python
 Welcome to the North-Hollywood Python, a strongly-typed, memory-safe, compiled Python dialect that transpiles to human-readable C.
 
-Benefits and features of NHP are the following:
+The benefits and features of NHP are the following:
 - Guarantees memory safety by enforcing RAII, and executing limited reference counting for closure-captured classes
   - Unlike rust, NoHoPython reference counting - which is only used for capturing classes for closures - guarantees no memory leaks. 
 - Guarantees type safety via a strong yet flexible static type-checker
@@ -25,6 +25,7 @@ Benefits and features of NHP are the following:
   - Built-in memory debugging that can report memory leaks
 
 # Table of Contents
+***
 - [CLI Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage)
     - [Environment Setup](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#environment-setup)
     - [Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#usage)
