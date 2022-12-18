@@ -1,6 +1,7 @@
 ### Key Differences from Python and C
 ***
 * `array<char>` is used instead of `string`
+* To comment, you use `#` instead of `//`
 * A `main()` function needs to be defined
 * To make a new class instance, you need to use the `new` keyword. An example is: `michael = new person("Michael", 17)`
 * You do not have to type `;` at the end of each line
@@ -39,15 +40,20 @@ Example: `def test_func(int numberToTakeIn) int:`
 
 
 ## Examples
-Example 1: Uses both modules and functions. This example demonstrates the calculation of the Fibonacci Sequence.
+Example 1: Uses both modules and functions. This example demonstrates the calculation of the Fibonacci Sequence and of a factorial by using two functions nested in a module called "recursion".
 ```﻿
-include "stdlib/io.nhp"
+include "io.nhp"
 
-def fib(int n) int:
-	return n if n < 10 else fib(n - 1) + fib(n - 2)
+mod recursion:
+	def fib(int n) int:
+		return 1 if n <= 1 else fib(n - 1) + fib(n - 2)
+	
+	def fact(int n) int:
+		return 1 if n == 0 else n * fact(n - 1)
 
 def main():
-	io::print(fib(46))
+	#io::print(recursion::fib(35))
+	io::print(recursion::fact(0-1))
 ```
 
 Example 2: Uses modules, classes, and functions.
