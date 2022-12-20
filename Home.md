@@ -31,5 +31,6 @@ The benefits and features of NHP are the following:
     - [Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#usage)
     - [Flags](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#flags)
     - [Shorthand Usage](https://github.com/TheRealMichaelWang/NoHoPython/wiki/CLI-Usage#shorthand-usage)
+- [Input & Output](https://github.com/TheRealMichaelWang/NoHoPython/wiki/Input-&-Output)
 - [Memory Analysis](https://github.com/TheRealMichaelWang/NoHoPython/wiki/Memory-Analysis)
 - [Modules, Functions, and Classes](https://github.com/TheRealMichaelWang/NoHoPython/wiki/Modules,-Functions-and-Classes)
